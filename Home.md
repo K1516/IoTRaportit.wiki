@@ -1,4 +1,4 @@
-# **Riston Internet of things projektin raporttien sivut**
+# **Internet of things raportit**
 
 ## Siällysluettelo
 
