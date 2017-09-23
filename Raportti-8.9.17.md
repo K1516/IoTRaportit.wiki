@@ -8,26 +8,26 @@
 
 ## **Current status of the project**
 
-| Tasks	| Responsible person | Status | Used time |
+| **Tasks**	| **Responsible person** | **Status** |**Used time** |
 | :-: | :-: | :-: | :-: |
-| Task 1.1: Select project | Risto Laine | DONE | In lesson: 2 h, In-home: 8 h |
-| Task 1.2: Project documentation | Risto Laine | DONE |
-| Task 1.3: Project management | Risto Laine | DONE |
-| Task 1.4: Prototype of Android program | Risto Laine | DONE |
-| Task 1.5: Research components for robot | Risto Laine | DONE |
-| Task 1.6: Research of how to do the project |	Risto Laine | DONE |
+| **Task 1.1:** Select project | Risto Laine | DONE | In lesson: 2 h, In-home: 8 h |
+| **Task 1.2:** Project documentation | Risto Laine | DONE |
+| **Task 1.3:** Project management | Risto Laine | DONE |
+| **Task 1.4:** Prototype of Android program | Risto Laine | DONE |
+| **Task 1.5:** Research components for robot | Risto Laine | DONE |
+| **Task 1.6:** Research of how to do the project | Risto Laine | DONE |
 
 
 **## Project planning for next sprint**
 
-| Tasks | Responsible person | Status |
+| **Tasks** | **Responsible person** | **Status** |
 | :-: | :-: | :-: |
-| Task 1: Do more research | Risto Laine | - |
-| Task 1.1: Show list of components what you need | Risto Laine | - |	
+| **Task 1:** Do more research | Risto Laine | - |
+| **Task 1.1:** Show list of components what you need | Risto Laine | - |	
 
 **Version management**
 
-_Documents version number: 2_
+_Documents version number: 4_
 
 
 
