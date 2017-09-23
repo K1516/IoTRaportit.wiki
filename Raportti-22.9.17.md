@@ -23,7 +23,7 @@
 
 **Version management**
 
-_Documents version number: 4_
+_Documents version number: 6_
 
 
 
@@ -32,8 +32,8 @@ _Documents version number: 4_
 
 | **Name** | **Week 36** | **Week 37** | **Week 38** | **Week 39** | **Week 40** | **Week 41** | **Week 42** | **SUM** |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | 
-| Risto | 10 | 13 | 4 | - | - | - | - | - | **27** |
-| **SUM** | **10** | **13** | **4** | - | - | - | - | - | **27** |
+| Risto | 10 | 13 | 4 | - | - | - | - | **27** |
+| **SUM** | **10** | **13** | **4** | - | - | - | - | **27** |
 
 
 
