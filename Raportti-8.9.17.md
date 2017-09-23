@@ -8,8 +8,7 @@
 
 | Tasks	| Responsible person | Status | Used time |
 | :-: | :-: | :-: | :-: |
-| Task 1.1: Select project | Risto Laine | DONE | In lesson: 2 h
-In home: 8 h |
+| Task 1.1: Select project | Risto Laine | DONE | In lesson: 2 h, In-home: 8 h |
 | Task 1.2: Project documentation | Risto Laine | DONE |
 | Task 1.3: Project management | Risto Laine | DONE |
 | Task 1.4: Prototype of Android program | Risto Laine | DONE |
@@ -34,9 +33,9 @@ _Documents version number: 2_
 **## Cumulative hours of project**
 
 | Name | Week 36 | Week 37 | Week 38 | Week 39 | Week 40 | Week 41 | |Week 42 | SUM |
-| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Risto | 10 | - | - | - | - | - | - | 10 |
-| SUM |	10 | - | - | - | - | - | - | 10 |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Risto | 10 | - | - | - | - | - | - | - | 10 |
+| SUM |	10 | - | - | - | - | - | - | - | 10 |
 
 
 
