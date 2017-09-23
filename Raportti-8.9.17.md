@@ -1,7 +1,9 @@
-# ** Week-report-week 36**					
+# Week-report-week 36				
 
 **Date: 08.09.2017**
+
 **Present:**
+
 **Risto Laine (Project Manager)**
 
 ## **Current status of the project**
