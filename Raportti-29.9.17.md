@@ -6,7 +6,7 @@
 
 **Risto Laine (Project Manager)**
 
-## **Current status of the project**
+## Current status of the project
 
 | **Tasks**	| **Responsible person** | **Status** |**Used time** |
 | :-: | :-: | :-: | :-: |
