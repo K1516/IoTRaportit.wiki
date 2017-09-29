@@ -26,7 +26,7 @@
 
 **Version management**
 
-_Documents version number: 1_
+_Documents version number: 2_
 
 
 
