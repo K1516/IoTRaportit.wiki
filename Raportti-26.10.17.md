@@ -30,7 +30,7 @@
 
 **Version management**
 
-_Documents version number: 2_
+_Documents version number: 3_
 
 **Problems**
 
@@ -43,8 +43,8 @@ _Documents version number: 2_
 
 | **Name** | **Week 36** | **Week 37** | **Week 38** | **Week 39** | **Week 40** | **Week 41** | **Week 42** | **Week 43 ** | **SUM** |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Risto | 10 | 13 | 4 | 4 | - | - | - | | **31** |
-| **SUM** | **10** | **13** | **4** | **4** | - | - | - | | **31** |
+| Risto | 10 | 13 | 4 | 4 | 0 | 0 | 4 | 8 | **43** |
+| **SUM** | **10** | **13** | **4** | **4** | **0** | **0** | **4** | **8** | **43** |
 
 
 
