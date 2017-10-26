@@ -19,7 +19,7 @@
 
 
 
-**## Project planning for next sprint**
+## Project planning for next sprint
 
 | **Tasks** | **Responsible person** | **Status** |
 | :-: | :-: | :-: |
@@ -30,7 +30,7 @@
 
 **Version management**
 
-_Documents version number: 3_
+_Documents version number: 4_
 
 **Problems**
 
