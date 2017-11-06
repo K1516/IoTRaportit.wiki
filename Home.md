@@ -12,7 +12,7 @@
 
 
 
-**Android sovelluksen koodi**
+**Työssä käytetyt koodi**
 
-* [Sovelluksen koodi](https://github.com/K1516/IoTProjekti)
+* [Android sovelluksen koodi](https://github.com/K1516/IoTProjekti)
 * [Tulevaisuudessa Raspberryn koodit]()
