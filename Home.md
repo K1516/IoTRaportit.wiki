@@ -14,5 +14,5 @@
 
 ### **Työssä käytetyt koodit**
 
-* [Android sovelluksen koodi](https://github.com/K1516/IoTProjekti)
+* [Android sovelluksen koodi](https://github.com/K1516/IOT)
 * [Tulevaisuudessa Raspberryn koodit]()
