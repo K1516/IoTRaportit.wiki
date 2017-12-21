@@ -12,6 +12,8 @@
 * [Raportti 17.11](https://github.com/K1516/IoTRaportit/wiki/Raportti-17.11.17)
 * [Raportti 24.11](https://github.com/K1516/IoTRaportit/wiki/Raportti-24.11.17)
 * [Raportti 01.12](https://github.com/K1516/IoTRaportit/wiki/Raportti-01.12.17)
+* [Raportti 21.12](https://github.com/K1516/IoTRaportit/wiki/Raportti-21.12.17)
+
 
 
 
